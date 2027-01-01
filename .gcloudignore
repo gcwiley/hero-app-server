@@ -1,0 +1,12 @@
+# This file specifies files that are *not* uploaded to Google
+
+.gcloudignore
+.git
+.gitignore
+#!include:.gitignore
+node_modules/
+.vscode/
+.idx
+*.log
+to-do-list.md
+eslint.config.js
